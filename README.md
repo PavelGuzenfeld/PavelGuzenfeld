@@ -60,9 +60,9 @@ Open-source projects and their docs: [pavelguzenfeld.com/open-source](https://pa
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#133](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/133) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-2. ❗ Opened issue [#130](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/130) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-3. 🎉 Merged PR [#126](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/126) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-4. 🔒 Closed issue [#110](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/110) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-5. 🔒 Closed issue [#108](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/108) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+1. ℹ️ Labeled issue [#558](https://github.com/PavelGuzenfeld/agent-sdlc/issues/558) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
+2. ℹ️ Labeled issue [#558](https://github.com/PavelGuzenfeld/agent-sdlc/issues/558) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
+3. ❗ Opened issue [#558](https://github.com/PavelGuzenfeld/agent-sdlc/issues/558) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
+4. ℹ️ Labeled issue [#557](https://github.com/PavelGuzenfeld/agent-sdlc/issues/557) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
+5. ℹ️ Labeled issue [#557](https://github.com/PavelGuzenfeld/agent-sdlc/issues/557) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
 <!--END_SECTION:activity-->
