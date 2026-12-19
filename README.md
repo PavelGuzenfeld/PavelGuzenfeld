@@ -60,9 +60,9 @@ Open-source projects and their docs: [pavelguzenfeld.com/open-source](https://pa
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#600](https://github.com/PavelGuzenfeld/agent-sdlc/pull/600) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
-2. ℹ️ Assigned PR [#600](https://github.com/PavelGuzenfeld/agent-sdlc/pull/600) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
-3. 💪 Opened PR [#600](https://github.com/PavelGuzenfeld/agent-sdlc/pull/600) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
-4. 🔒 Closed issue [#557](https://github.com/PavelGuzenfeld/agent-sdlc/issues/557) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
-5. 🗣 Commented on [#557](https://github.com/PavelGuzenfeld/agent-sdlc/issues/557#issuecomment-7816720920) in [PavelGuzenfeld/agent-sdlc](https://github.com/PavelGuzenfeld/agent-sdlc)
+1. ℹ️ Labeled issue [#366](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/366) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+2. ℹ️ Assigned PR [#371](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/371) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+3. 💪 Opened PR [#371](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/371) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+4. ℹ️ Assigned issue [#366](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/366) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+5. 🎉 Merged PR [#368](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/368) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
 <!--END_SECTION:activity-->
