@@ -60,9 +60,9 @@ Open-source projects and their docs: [pavelguzenfeld.com/open-source](https://pa
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#366](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/366) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-2. ℹ️ Assigned PR [#371](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/371) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-3. 💪 Opened PR [#371](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/371) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-4. ℹ️ Assigned issue [#366](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/366) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
-5. 🎉 Merged PR [#368](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/368) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+1. ℹ️ Assigned PR [#391](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/391) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+2. 💪 Opened PR [#391](https://github.com/PavelGuzenfeld/ai-cpp-course/pull/391) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+3. ℹ️ Assigned issue [#390](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/390) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+4. ℹ️ Labeled issue [#390](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/390) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
+5. ℹ️ Labeled issue [#390](https://github.com/PavelGuzenfeld/ai-cpp-course/issues/390) in [PavelGuzenfeld/ai-cpp-course](https://github.com/PavelGuzenfeld/ai-cpp-course)
 <!--END_SECTION:activity-->
