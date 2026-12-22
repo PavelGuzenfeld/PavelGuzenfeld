@@ -147,10 +147,10 @@ update_repo "ros2-alpine" \
     "" \
     '"docker", "ros2", "alpine", "robotics", "edge-computing", "container", "jazzy"'
 
-update_repo "ai-cpp-course" \
-    "Modern C++ course designed for AI/ML engineers transitioning to systems programming" \
+update_repo "edge-ai-performance-aware-course" \
+    "Production C++ for CV/AI Python developers, with performance measured on x86, CUDA and Jetson" \
     "" \
-    '"cpp", "cpp23", "course", "tutorial", "ai", "education"'
+    '"cpp", "python", "nanobind", "cuda", "jetson", "tensorrt", "performance", "course"'
 
 update_repo "incubator-experimental" \
     "Experimental prototypes and proof-of-concepts — ideas that may graduate to standalone repos" \
