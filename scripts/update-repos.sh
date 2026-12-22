@@ -148,7 +148,7 @@ update_repo "ros2-alpine" \
     '"docker", "ros2", "alpine", "robotics", "edge-computing", "container", "jazzy"'
 
 update_repo "edge-ai-performance-aware-course" \
-    "Production C++ for CV/AI Python developers, with performance measured on x86, CUDA and Jetson" \
+    "Performance-aware Edge AI for AI/CV Developers" \
     "" \
     '"cpp", "python", "nanobind", "cuda", "jetson", "tensorrt", "performance", "course"'
 
